@@ -1,6 +1,4 @@
-# 25-2_DSL_Modeling_RecSys_
-
-## **Running Course Recommendation System**
+# 25-2_DSL_Modeling_RecSys_Running_Course_Recommendation
 
 **Personalized Running Route Recommender for Seodaemun-gu, Seoul**
 
